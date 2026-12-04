@@ -12,8 +12,9 @@ later, open a fresh chat and ask, "We have a tighter budget now. Would you still
 Brain can use your earlier research, the reasons behind your decision, and your updated notes to help you
 reconsider without starting from scratch.
 
-**[Download Rulith Brain 0.2.10 for Windows](https://github.com/rulith-dev/rulith-brain/releases/latest)** -
-free for 30 days, no payment details asked. Product page: [rulith.ai](https://rulith.ai/brain.html).
+**[Download Rulith Brain 0.3.0 for Windows](https://github.com/rulith-dev/rulith-brain/releases/latest)** -
+free with a memory of up to 10 million tokens, no payment details asked. Product page:
+[rulith.ai](https://rulith.ai/brain.html).
 Already using [Rulith Inference](https://github.com/rulith-dev/rulith-inference)? Since 0.8.0 its **Brain** page runs
 Brain with the model you already have, and shares the licence and memories with this app.
 
@@ -49,12 +50,12 @@ never used first.
 
 ## Install and start
 
-1. Download `Rulith-Brain-Setup-0.2.10.exe` from
+1. Download `Rulith-Brain-Setup-0.3.0.exe` from
    [GitHub Releases](https://github.com/rulith-dev/rulith-brain/releases/latest) and run it. The setup includes
    the engine, installs for your Windows account without administrator rights, and the app checks the signature
    of each update before installing it. If Windows SmartScreen shows "Windows protected your PC", choose
    **More info**, then **Run anyway**.
-2. Open Rulith Brain. On the **Start** page, start your free 30-day trial (a memory of up to 10 million tokens),
+2. Open Rulith Brain. On the **Start** page, choose **Start free** (a memory of up to 10 million tokens, free for good),
    download the model **Qwen3.8-Flash-Next** (about 107 GB) or select a copy already on your PC, and create a
    memory.
 3. Select **Load the model and start**. Loading takes a few minutes. Then ask in **Chat**, give it a folder in
@@ -100,26 +101,26 @@ passages are done in the app.
 | System | Windows 11 |
 | Supported models | Qwen3.8-Flash-Next: 180B parameters in all, 6B active per token. The app downloads it (about 107 GB), or uses a copy already on your PC. Your licence covers the models later versions add |
 | Disk | About 107 GB for the model, and for the memory about 6.5 GB for every million tokens it holds |
-| Connection | To download the app and the model, and once each to start the trial, to activate a licence and to move one. Local chat then works offline; web research needs a connection |
+| Connection | To download the app and the model, and once each to start the free size, to activate a licence and to move one. Local chat then works offline; web research needs a connection |
 
 Brain needs the graphics memory for itself: unload a model another app holds before you start it.
 
 ## Sizes and prices
 
-Start with the free 30-day trial of the 10M size: once per device, no payment details asked. A licence is a
-one-time purchase for one device, with no subscription; the price depends on how much the memory can hold.
-Purchases open later, and [rulith.ai](https://rulith.ai/brain.html#sizes) shows which sizes are on sale.
+A memory of up to 10 million tokens is free on every device, with no time limit: no licence key, no payment
+details asked. A larger memory is a one-time purchase for one device, with no subscription; the price depends on
+how much the memory can hold. Buy on [rulith.ai](https://rulith.ai/brain.html#sizes).
 
 | Size | What it holds | One-time price |
 |---|---|---|
-| 10M tokens | A memory of up to 10 million tokens - about 15,000 pages | 20 USD |
-| 50M tokens | A memory of up to 50 million tokens - about 75,000 pages | 100 USD |
-| 200M tokens | A memory of up to 200 million tokens - about 300,000 pages | 200 USD |
-| Unlimited | As large a memory as your device can hold | 500 USD |
+| 10M tokens | A memory of up to 10 million tokens - about 15,000 pages | Free |
+| 50M tokens | A memory of up to 50 million tokens - about 75,000 pages | 50 USD |
+| 200M tokens | A memory of up to 200 million tokens - about 300,000 pages | 100 USD |
+| Unlimited | As large a memory as your device can hold | 200 USD |
 
 Tokens are the pieces of text the model reads. A size is the most one memory may hold. The app also estimates
 how large a memory your device can hold, from its free memory and disk space. For example, on a PC with an
-estimate of 40 million tokens, the trial covers the first 10 million, and a 50M licence covers growth up to the
+estimate of 40 million tokens, the free size covers the first 10 million, and a 50M licence covers growth up to the
 roughly 40 million the PC can hold. Prices do not include sales tax or VAT; Creem, the merchant of record, adds
 it at checkout where it applies.
 
@@ -137,12 +138,13 @@ later, and every update for your device and size.
 
 ## Questions
 
-- **How does the trial work?** Each device gets one free 30-day trial with a memory of up to 10M tokens, starting
-  when you start it on the app's **Start** page. After it ends, Brain needs a licence to run and your memory
-  folder stays on disk.
+- **How does the free size work?** Choose **Start free** on the app's **Start** page, also on a device whose
+  earlier 30 free days have ended. Each device gets one free licence for a memory of up to 10M tokens, with no
+  time limit; it needs a connection once. For a memory that grows larger, buy a larger size with a one-time
+  payment.
 - **Where is my memory?** In a folder on your disk. You can back it up or move it, and the app sends none of it
   anywhere.
-- **Does it work offline?** Yes. After the model is downloaded and the trial or licence is started, chatting and
+- **Does it work offline?** Yes. After the model is downloaded and the free size or a licence is started, chatting and
   learning from local files need no connection.
 - **What does the Agent add?** While Brain is running, the Agent can research a question on the web and draw on
   the same memory you use in Chat.

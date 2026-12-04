@@ -1,7 +1,7 @@
 # Rulith Brain - End User Licence Agreement
 
 Licensor: Tengfei Xiao, an individual developer based in China ("the Licensor"). Contact: contact@rulith.ai.
-Licences are sold through rulith.ai; payments are processed by Creem, the merchant of record. Effective: 25 November 2026.
+Licences are sold through rulith.ai; payments are processed by Creem, the merchant of record. Effective: 5 December 2026.
 
 Copyright (c) 2026 Tengfei Xiao. All rights reserved.
 
@@ -18,11 +18,11 @@ Software: it is open source under the MIT licence (its own LICENSE), and this ag
 By installing or using the Software you accept this agreement. If you do not accept it, do not install or use the
 Software.
 
-## 2. Trial
+## 2. Free size
 
-You may use the Software for 30 days on one device without a licence, once per device, with a memory of up to 10
-million tokens. Starting the trial needs an internet connection once. When the trial ends, the Software no longer loads a memory until a licence is
-installed. Your memory folders stay on your disk.
+You may use the Software free of charge on one device, with a memory of up to 10 million tokens, without a time limit.
+The free size is given once per device and needs an internet connection once to start. A larger memory needs a licence
+for the device (section 3); your memory folders stay on your disk and keep growing under it.
 
 ## 3. Licence
 
@@ -55,11 +55,11 @@ on the previous device.
 Memory folders, documents and conversations are your data. The Software keeps them on your device and sends none of
 them to the Licensor.
 
-The Software contacts the Licensor's licence service only when you start a trial, activate a licence or move it to
+The Software contacts the Licensor's licence service only when you start the free size, activate a licence or move it to
 another device. It then sends a device identifier (a value derived from identifiers of your device's hardware) and, for
 an activation or a move, the licence key. The licence service passes the device
 identifier on to Creem, the merchant of record, as the name of the licence key's activation. The licence service keeps
-what it needs to apply this agreement: which devices have had a trial, which device a licence key is activated on, and
+what it needs to apply this agreement: which devices have the free size, which device a licence key is activated on, and
 when it was moved.
 
 The desktop app also connects to download its updates, the runtime and the model files, and - with the chat's Web
