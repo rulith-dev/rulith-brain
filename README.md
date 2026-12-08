@@ -12,7 +12,7 @@ later, open a fresh chat and ask, "We have a tighter budget now. Would you still
 Brain can use your earlier research, the reasons behind your decision, and your updated notes to help you
 reconsider without starting from scratch.
 
-**[Download Rulith Brain 0.3.0 for Windows](https://github.com/rulith-dev/rulith-brain/releases/latest)** -
+**[Download Rulith Brain 0.4.0 for Windows](https://github.com/rulith-dev/rulith-brain/releases/latest)** -
 free with a memory of up to 10 million tokens, no payment details asked. Product page:
 [rulith.ai](https://rulith.ai/brain.html).
 Already using [Rulith Inference](https://github.com/rulith-dev/rulith-inference)? Since 0.8.0 its **Brain** page runs
@@ -50,14 +50,13 @@ never used first.
 
 ## Install and start
 
-1. Download `Rulith-Brain-Setup-0.3.0.exe` from
+1. Download `Rulith-Brain-Setup-0.4.0.exe` from
    [GitHub Releases](https://github.com/rulith-dev/rulith-brain/releases/latest) and run it. The setup includes
    the engine, installs for your Windows account without administrator rights, and the app checks the signature
    of each update before installing it. If Windows SmartScreen shows "Windows protected your PC", choose
    **More info**, then **Run anyway**.
 2. Open Rulith Brain. On the **Start** page, choose **Start free** (a memory of up to 10 million tokens, free for good),
-   download the model **Qwen3.8-Flash-Next** (about 107 GB) or select a copy already on your PC, and create a
-   memory.
+   create a memory, and download its model **Qwen4-35B-A3B** (about 35 GB) or select a copy already on your PC.
 3. Select **Load the model and start**. Loading takes a few minutes. Then ask in **Chat**, give it a folder in
    **Learn**, and choose what it remembers in **Settings**. The interface is in English and Chinese.
 
@@ -99,8 +98,8 @@ passages are done in the app.
 | Machine | An AMD Ryzen AI Max+ 395 PC with Radeon 8060S graphics and 128 GB of memory |
 | Graphics memory | 64 GB, set in the BIOS |
 | System | Windows 11 |
-| Supported models | Qwen3.8-Flash-Next: 180B parameters in all, 6B active per token. The app downloads it (about 107 GB), or uses a copy already on your PC. Your licence covers the models later versions add |
-| Disk | About 107 GB for the model, and for the memory about 6.5 GB for every million tokens it holds |
+| Supported models | Qwen4-35B-A3B for new memories: 35B parameters in all, 3B active per token (about 35 GB). Qwen3.8-Flash-Next for the memories made with it: 180B parameters in all, 6B active per token (about 107 GB). The app downloads the model a memory needs, or uses a copy already on your PC. Your licence covers both, and the models later versions add |
+| Disk | About 35 GB for Qwen4-35B-A3B (about 107 GB for Qwen3.8-Flash-Next), and for the memory about 5.3 GB for every million tokens it holds (about 6.1 GB with Qwen3.8-Flash-Next) |
 | Connection | To download the app and the model, and once each to start the free size, to activate a licence and to move one. Local chat then works offline; web research needs a connection |
 
 Brain needs the graphics memory for itself: unload a model another app holds before you start it.
