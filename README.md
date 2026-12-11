@@ -12,7 +12,7 @@ later, open a fresh chat and ask, "We have a tighter budget now. Would you still
 Brain can use your earlier research, the reasons behind your decision, and your updated notes to help you
 reconsider without starting from scratch.
 
-**[Download Rulith Brain 0.4.1 for Windows](https://github.com/rulith-dev/rulith-brain/releases/latest)** -
+**[Download Rulith Brain 0.4.2 for Windows](https://github.com/rulith-dev/rulith-brain/releases/latest)** -
 free with a memory of up to 10 million tokens, no payment details asked. Product page:
 [rulith.ai](https://rulith.ai/brain.html).
 Already using [Rulith Inference](https://github.com/rulith-dev/rulith-inference)? Since 0.8.0 its **Brain** page runs
@@ -50,7 +50,7 @@ never used first.
 
 ## Install and start
 
-1. Download `Rulith-Brain-Setup-0.4.1.exe` from
+1. Download `Rulith-Brain-Setup-0.4.2.exe` from
    [GitHub Releases](https://github.com/rulith-dev/rulith-brain/releases/latest) and run it. The setup includes
    the engine, installs for your Windows account without administrator rights, and the app checks the signature
    of each update before installing it. If Windows SmartScreen shows "Windows protected your PC", choose
