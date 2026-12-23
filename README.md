@@ -57,6 +57,8 @@ never used first.
    **More info**, then **Run anyway**.
 2. Open Rulith Brain. On the **Start** page, choose **Start free** (a memory of up to 10 million tokens, free for good),
    create a memory, and download its model **Qwen4-35B-A3B** (about 35 GB) or select a copy already on your PC.
+   When you create your first memory, choose **Change** first and select a folder that already exists.
+   第一次创建记忆时，请先点“更改”，选择一个已有的文件夹。
 3. Select **Load the model and start**. Loading takes a few minutes. Then ask in **Chat**, give it a folder in
    **Learn**, and choose what it remembers in **Settings**. The interface is in English and Chinese.
 
